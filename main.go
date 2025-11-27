@@ -75,14 +75,17 @@ func cardHandler(w http.ResponseWriter, r *http.Request) {
 			  filter="url(#purpleGlow)"
 			  clip-path="url(#revealClip)">
 			<tspan x="20" dy="0">Hi everyone!</tspan>
+			<tspan x="20" dy="18"></tspan>
 			<tspan x="20" dy="18">I'm a young developer currently at school, my languages as of the moment are:</tspan>
 			<tspan x="40" dy="18">- Rust</tspan>
 			<tspan x="40" dy="18">- C#</tspan>
 			<tspan x="40" dy="18">- Golang</tspan>
 			<tspan x="40" dy="18">- Swift for iOS</tspan>
+			<tspan x="20" dy="18"></tspan>
 			<tspan x="20" dy="18">I love creating projects that challenge me to learn new things and improve my skills.</tspan>
 			<tspan x="20" dy="18">Feel free to check out my GitHub for more of my works!</tspan>
-			<tspan x="20" dy="18">(This little card was made with Golang and SVG!)</tspan>
+			<tspan x="20" dy="18"></tspan>
+			<tspan x="20" dy="18">This little card was made with Golang and SVG! (Available here: https://github.com/onihilist/iOSCard)</tspan>
 		</text>
 	</a>
 
